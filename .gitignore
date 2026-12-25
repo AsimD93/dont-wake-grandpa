@@ -1,0 +1,20 @@
+# Roblox place files (the real game is saved on Roblox)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Passwords, keys and personal settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Files made by the computer or an editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.log
+*.tmp

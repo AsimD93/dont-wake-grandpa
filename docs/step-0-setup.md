@@ -1,4 +1,4 @@
-# Step 1: Setup
+# Step 0: Setup
 
 ## What we built and why
 

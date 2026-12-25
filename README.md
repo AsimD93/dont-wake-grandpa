@@ -10,12 +10,15 @@ page in simple English, so other beginners can follow along.
 
 ## Current status
 
-**The game is not playable yet.** Step 1, the setup, is done. The house,
-the snacks and grandpa come in later steps.
+**The game is not playable yet.** You can walk through the empty house
+with two floors. Furniture, the garden, the snacks and grandpa come in
+later steps.
 
 ## Screenshots
 
-*Coming soon, when there is a house to show.*
+![The house at night, seen from the front](docs/images/house-shell.jpg)
+
+*The empty house. The garden and the porch are not built yet.*
 
 ## How to play
 
@@ -35,7 +38,8 @@ are carrying.
 
 | Step | What we build | Status |
 |---|---|---|
-| 1 | [Setup: GameConfig and folders](docs/step-1-setup.md) | Done |
+| 0 | [Setup: GameConfig and folders](docs/step-0-setup.md) | Done |
+| 1 | [House: floors, walls, stairs and roof](docs/step-1-house.md) | Empty house done |
 
 New steps are added here when they work.
 
@@ -44,7 +48,7 @@ New steps are added here when they work.
 | Place | What is in it |
 |---|---|
 | `src/` | Copies of the scripts, in the same folders as in Roblox Studio |
-| `docs/` | One explanation page for each step |
+| `docs/` | One explanation page for each step, and the [house plan](docs/house-plan.md) |
 | `CLAUDE.md` | The game plan and the rules Claude Code follows |
 
 The real version of the game is in Roblox Studio. The scripts here are

@@ -10,15 +10,20 @@ page in simple English, so other beginners can follow along.
 
 ## Current status
 
-**The game is not playable yet.** You can walk through the empty house
-with two floors. Furniture, the garden, the snacks and grandpa come in
+**The game is not playable yet.** You can walk through the house and hide
+in the hall, kitchen, dining room and library. The living room and the
+upper floor are still empty. The garden, the snacks and grandpa come in
 later steps.
 
 ## Screenshots
 
 ![The house at night, seen from the front](docs/images/house-shell.jpg)
 
-*The empty house. The garden and the porch are not built yet.*
+*The house from outside. The garden and the porch are not built yet.*
+
+![The library with bookcases up to the ceiling](docs/images/library.jpg)
+
+![The kitchen with the island](docs/images/kitchen.jpg)
 
 ## How to play
 
@@ -39,7 +44,8 @@ are carrying.
 | Step | What we build | Status |
 |---|---|---|
 | 0 | [Setup: GameConfig and folders](docs/step-0-setup.md) | Done |
-| 1 | [House: floors, walls, stairs and roof](docs/step-1-house.md) | Empty house done |
+| 1 | [House: floors, walls, stairs and roof](docs/step-1-house.md) | Done |
+| 1d | [Furniture on the ground floor](docs/step-1d-ground-floor.md) | 4 of 5 rooms done |
 
 New steps are added here when they work.
 

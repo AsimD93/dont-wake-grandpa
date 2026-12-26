@@ -26,6 +26,17 @@ local GameConfig = {
 		ChaseSpeed = 14,
 		CatchDistance = 4, -- in studs
 	},
+
+	-- Small movements that make the house feel alive. Only for looks.
+	Mood = {
+		PendulumDegrees = 5, -- how far the pendulum swings to each side
+		PendulumSeconds = 2, -- time for one swing to the left and back
+		CurtainDegrees = 1.2,
+		CurtainSeconds = 6,
+		SwingDistance = 70, -- things farther away than this stand still
+		FireFlicker = 0.35, -- 0 is a steady light, 1 is very wild
+		FireSpeed = 5,
+	},
 }
 
 -- Lock every group, so no script can change a number by accident.

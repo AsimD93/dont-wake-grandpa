@@ -11,20 +11,20 @@ page in simple English, so other beginners can follow along.
 ## Current status
 
 **The game is not playable yet.** You start on the street, walk through
-the garden and explore the house on both floors. Only the living room is
-still empty. The snacks and grandpa come in later steps.
+the garden and explore the dark house on both floors. The map is finished.
+The snacks, the noise meter and grandpa come in later steps.
 
 ## Screenshots
 
-![The garden gate and the house at night](docs/images/garden-gate.jpg)
+![The house at night, seen from the gate](docs/images/night-gate.jpg)
 
-![The stone path through the garden](docs/images/garden-path.jpg)
+![The dark hall with one warm lamp](docs/images/night-hall.jpg)
 
-![The library with bookcases up to the ceiling](docs/images/library.jpg)
+![The living room with the fireplace](docs/images/night-living-room.jpg)
 
-![The kitchen with the island](docs/images/kitchen.jpg)
+![The library with the desk lamp](docs/images/night-library.jpg)
 
-![The hobby room with the model train](docs/images/hobby-room.jpg)
+![The hobby room in the moonlight](docs/images/night-hobby-room.jpg)
 
 ## How to play
 
@@ -46,9 +46,10 @@ are carrying.
 |---|---|---|
 | 0 | [Setup: GameConfig and folders](docs/step-0-setup.md) | Done |
 | 1 | [House: floors, walls, stairs and roof](docs/step-1-house.md) | Done |
-| 1d | [Furniture on the ground floor](docs/step-1d-ground-floor.md) | 4 of 5 rooms done |
+| 1d | [Furniture on the ground floor](docs/step-1d-ground-floor.md) | Done (living room in 1g) |
 | 1e | [Furniture on the upper floor](docs/step-1e-upper-floor.md) | Done |
 | 1f | [Front garden and street](docs/step-1f-garden.md) | Done |
+| 1g | [Light, mood and living room](docs/step-1g-light-and-mood.md) | Done |
 
 New steps are added here when they work.
 
@@ -68,6 +69,7 @@ copies, so you can read them without opening Studio.
 1. Open Roblox Studio and make a new Baseplate.
 2. Open a script in `src/`. Its folder tells you where it belongs. For
    example, `src/ReplicatedStorage/GameConfig.luau` is a ModuleScript
-   called `GameConfig` in ReplicatedStorage.
+   called `GameConfig` in ReplicatedStorage. A name that ends in
+   `.client.luau` is a LocalScript.
 3. Make that script in Studio and paste the code into it.
 4. Follow the step's page in `docs/` to add the folders and test it.

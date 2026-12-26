@@ -11,9 +11,8 @@ page in simple English, so other beginners can follow along.
 ## Current status
 
 **The game is not playable yet.** You can walk through the house and hide
-in the hall, kitchen, dining room and library. The living room and the
-upper floor are still empty. The garden, the snacks and grandpa come in
-later steps.
+in almost every room on both floors. Only the living room is still empty.
+The garden, the snacks and grandpa come in later steps.
 
 ## Screenshots
 
@@ -24,6 +23,8 @@ later steps.
 ![The library with bookcases up to the ceiling](docs/images/library.jpg)
 
 ![The kitchen with the island](docs/images/kitchen.jpg)
+
+![The hobby room with the model train](docs/images/hobby-room.jpg)
 
 ## How to play
 
@@ -46,6 +47,7 @@ are carrying.
 | 0 | [Setup: GameConfig and folders](docs/step-0-setup.md) | Done |
 | 1 | [House: floors, walls, stairs and roof](docs/step-1-house.md) | Done |
 | 1d | [Furniture on the ground floor](docs/step-1d-ground-floor.md) | 4 of 5 rooms done |
+| 1e | [Furniture on the upper floor](docs/step-1e-upper-floor.md) | Done |
 
 New steps are added here when they work.
 

@@ -10,15 +10,15 @@ page in simple English, so other beginners can follow along.
 
 ## Current status
 
-**The game is not playable yet.** You can walk through the house and hide
-in almost every room on both floors. Only the living room is still empty.
-The garden, the snacks and grandpa come in later steps.
+**The game is not playable yet.** You start on the street, walk through
+the garden and explore the house on both floors. Only the living room is
+still empty. The snacks and grandpa come in later steps.
 
 ## Screenshots
 
-![The house at night, seen from the front](docs/images/house-shell.jpg)
+![The garden gate and the house at night](docs/images/garden-gate.jpg)
 
-*The house from outside. The garden and the porch are not built yet.*
+![The stone path through the garden](docs/images/garden-path.jpg)
 
 ![The library with bookcases up to the ceiling](docs/images/library.jpg)
 
@@ -48,6 +48,7 @@ are carrying.
 | 1 | [House: floors, walls, stairs and roof](docs/step-1-house.md) | Done |
 | 1d | [Furniture on the ground floor](docs/step-1d-ground-floor.md) | 4 of 5 rooms done |
 | 1e | [Furniture on the upper floor](docs/step-1e-upper-floor.md) | Done |
+| 1f | [Front garden and street](docs/step-1f-garden.md) | Done |
 
 New steps are added here when they work.
 
